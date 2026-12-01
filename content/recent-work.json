@@ -3,6 +3,36 @@
   "items": [
     {
       "category": "Appearances",
+      "date": "2026-11-19",
+      "title": "Closing Keynote: Knowledge Sharing, AI, & Enterprise Intelligence for Enterprise Success",
+      "publisher": "KMWorld and Enterprise AI World 2026 · Washington, DC",
+      "url": "https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx",
+      "status": "Closing keynote",
+      "label": "Keynote",
+      "focus": "Closing keynote panel for KMWorld and Enterprise AI World, with moderator Kim Glover and fellow panelists Ross Smith, Sandra Montanino, and Brian Pichman."
+    },
+    {
+      "category": "Appearances",
+      "date": "2026-11-18",
+      "title": "Explainability Is Infrastructure, Not a Feature",
+      "publisher": "Enterprise AI World 2026 · Washington, DC",
+      "url": "https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx",
+      "status": "Conference talk",
+      "label": "Talk",
+      "focus": "How explainable systems support governance, risk management, and organizational confidence as AI takes part in business decisions."
+    },
+    {
+      "category": "Appearances",
+      "date": "2026-11-16",
+      "title": "W5: AI Ethics, Governance, & Practice",
+      "publisher": "KMWorld 2026 workshop · Washington, DC",
+      "url": "https://www.kmworld.com/Conference/2026/Beth-Rudden.aspx",
+      "status": "Conference workshop",
+      "label": "Workshop",
+      "focus": "Three-hour workshop on AI ethics, governance, and organizational practice, led with Anna Panagiotou of The Cynefin Co."
+    },
+    {
+      "category": "Appearances",
       "date": "2026-09-25",
       "title": "Who Did the Work?",
       "publisher": "WeAreDevelopers World Congress North America",
@@ -126,24 +156,6 @@
       "url": "https://www.enterpriseaiworld.com/Articles/Columns/Crossing-the-AI-Chasm/The-Users-We-Didnt-Plan-For-173023.aspx",
       "status": "Published column",
       "focus": "The people and use cases encountered beyond an AI system’s intended design."
-    },
-    {
-      "category": "Upcoming listings",
-      "date": "2026-11-18",
-      "title": "Explainability Is Infrastructure, Not a Feature",
-      "publisher": "Enterprise AI World 2026",
-      "url": "https://www.enterpriseaiworld.com/Conference/2025/Beth-Rudden.aspx",
-      "status": "Scheduled · 10:45–11:30 a.m.",
-      "focus": "Organizer’s profile lists this 2026 session despite retaining a 2025 URL and page footer."
-    },
-    {
-      "category": "Upcoming listings",
-      "date": "2026-11-19",
-      "title": "Closing Keynote: Knowledge Sharing, AI, & Enterprise Intelligence for Enterprise Success",
-      "publisher": "Enterprise AI World 2026",
-      "url": "https://www.enterpriseaiworld.com/Conference/2025/Beth-Rudden.aspx",
-      "status": "Scheduled · 4–5 p.m.",
-      "focus": "Future program listing, not a completed appearance."
     }
   ]
 }

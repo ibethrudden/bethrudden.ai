@@ -70,10 +70,10 @@ groups=[
  ['Executive Profile','The work in five outcomes','Professional Experience'],
  ['Board & Advisory','Patents, Publications & Open Technical Assets','Education & Credentials','IBM Appointments','Professional Certifications','Books'],
  ['Writing & Expert Contributions','Selected Podcasts & Interviews'],
- ['Awards & Recognition','Policy & Public Accountability','Selected Keynotes & Public Leadership','Upcoming Speaking']
+ ['Awards & Recognition','Policy & Public Accountability','Selected Keynotes & Public Leadership']
 ]
 assert set(sum(groups,[]))==set(sections),(set(sections)-set(sum(groups,[])))
-story=[Paragraph('Beth Rudden',styles['name']),Paragraph('Business and technology executive<br/>Founder and CEO, Bast AI | IBM Distinguished Engineer | Board trustee',styles['deck']),Paragraph('Denver, Colorado | <a href="https://bethrudden.ai">bethrudden.ai</a> | <a href="mailto:beth@bast.ai">beth@bast.ai</a> | <a href="https://linkedin.com/in/brudden">LinkedIn</a>',styles['contact'])]
+story=[Paragraph('Beth Rudden',styles['name']),Paragraph('Business and technology executive<br/>Co-founder and CEO, Bast AI | IBM Distinguished Engineer | Board trustee',styles['deck']),Paragraph('Denver, Colorado | <a href="https://bethrudden.ai">bethrudden.ai</a> | <a href="mailto:beth@bast.ai">beth@bast.ai</a> | <a href="https://linkedin.com/in/brudden">LinkedIn</a>',styles['contact'])]
 for i,group in enumerate(groups):
     if i: story.append(PageBreak())
     for name in group: add_section(story,name)

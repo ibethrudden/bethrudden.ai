@@ -7,7 +7,7 @@ Beth Rudden's personal professional site, hosted with GitHub Pages. The site cen
 - `index.html`: personal introduction, five approved outcomes, and recent work
 - `work.html`: leadership at Bast and IBM, board service, and public leadership; preserves the earlier URL
 - `writing.html`: dated publications, books, and writing resources
-- `speaking.html`: talks, podcasts, and explicitly labeled upcoming sessions
+- `speaking.html`: talks, workshops, keynotes, and podcasts
 - `cv.html`: complete web CV with a section index
 - `Beth-Rudden-CV.pdf`: downloadable full CV
 - `privacy.html`: analytics choices, contact, and accessibility information
@@ -22,7 +22,7 @@ Use `python scripts/build_site.py` to rebuild all six HTML pages and the sitemap
 
 - `content/career.json` contains Beth's approved profile, five outcomes, and appointment language.
 - `content/cv-sections.json` preserves the complete approved CV sections as HTML fragments, including direct publication links.
-- `content/recent-work.json` contains dated appearances, publications, and scheduled sessions verified October 15, 2026. Keep entries synchronized with the full CV sections when making future content edits.
+- `content/recent-work.json` contains dated appearances, publications, and conference sessions, updated December 1, 2026. Keep entries synchronized with the full CV sections when making future content edits.
 
 IBM Distinguished Engineer is an appointment; never describe it as former. Keep the two IBM P&Ls distinct. Do not replace the approved leadership framing with a catalogue of metrics.
 
