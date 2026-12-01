@@ -3,12 +3,21 @@
   "items": [
     {
       "category": "Appearances",
+      "date": "2026-12-01",
+      "title": "How Caregiving Shaped Bast AI: Beth Rudden on Finding Purpose and the Right Market",
+      "publisher": "Sales Talk for CEOs · Alice Heiman",
+      "url": "https://podcasts.apple.com/us/podcast/how-caregiving-shaped-bast-ai-beth-rudden-on-finding/id1576963741?i=1000805064065",
+      "status": "Published podcast",
+      "focus": "Caregiving, focusing Bast AI on one market, and why trustworthy AI shows where its answers come from."
+    },
+    {
+      "category": "Appearances",
       "date": "2026-11-19",
-      "title": "Closing Keynote: Knowledge Sharing, AI, & Enterprise Intelligence for Enterprise Success",
+      "title": "Knowledge Sharing, AI, & Enterprise Intelligence for Enterprise Success",
       "publisher": "KMWorld and Enterprise AI World 2026 · Washington, DC",
       "url": "https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx",
       "status": "Closing keynote",
-      "label": "Keynote",
+      "label": "Closing Keynote",
       "focus": "Closing keynote panel for KMWorld and Enterprise AI World, with moderator Kim Glover and fellow panelists Ross Smith, Sandra Montanino, and Brian Pichman."
     },
     {
@@ -17,9 +26,9 @@
       "title": "Explainability Is Infrastructure, Not a Feature",
       "publisher": "Enterprise AI World 2026 · Washington, DC",
       "url": "https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx",
-      "status": "Conference talk",
-      "label": "Talk",
-      "focus": "How explainable systems support governance, risk management, and organizational confidence as AI takes part in business decisions."
+      "status": "Keynote",
+      "label": "Keynote",
+      "focus": "Keynote on how explainable systems support governance, risk management, and organizational confidence as AI takes part in business decisions."
     },
     {
       "category": "Appearances",
@@ -30,6 +39,15 @@
       "status": "Conference workshop",
       "label": "Workshop",
       "focus": "Three-hour workshop on AI ethics, governance, and organizational practice, led with Anna Panagiotou of The Cynefin Co."
+    },
+    {
+      "category": "Appearances",
+      "date": "2026-10-29",
+      "title": "What It Takes to Build AI Hospitals Can Trust",
+      "publisher": "FlashCast · RegulatingAI · Katie Allen and Sanjay Puri",
+      "url": "https://www.youtube.com/watch?v=UCfUNsOHvfI",
+      "status": "Published podcast",
+      "focus": "Explainability and accountability in healthcare AI, and why a citation is not the same as explaining an AI decision."
     },
     {
       "category": "Appearances",
