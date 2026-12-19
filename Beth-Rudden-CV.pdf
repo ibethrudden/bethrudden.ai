@@ -2,7 +2,7 @@
 %“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 11 0 R
+/F1 2 0 R /F2 3 0 R /F3 12 0 R
 >>
 endobj
 2 0 obj
@@ -38,7 +38,7 @@ endobj
 endobj
 7 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 45 0 R /MediaBox [ 0 0 612 792 ] /Parent 44 0 R /Resources <<
+/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 50 0 R /MediaBox [ 0 0 612 792 ] /Parent 49 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -63,229 +63,212 @@ endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ibm.github.io/data-science-best-practices/)
->> /Border [ 0 0 0 ] /Rect [ 49 498.5 201.83 510.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://womensmediacenter.com/shesource/expert/beth-rudden)
+>> /Border [ 0 0 0 ] /Rect [ 49 624 130.15 636 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://ibm-labs.github.io/data-science-best-practices/)
+>> /Border [ 0 0 0 ] /Rect [ 49 483 201.83 495 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
-/Annots [ 8 0 R 9 0 R 10 0 R ] /Contents 46 0 R /MediaBox [ 0 0 612 792 ] /Parent 44 0 R /Resources <<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Annots [ 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 51 0 R /MediaBox [ 0 0 612 792 ] /Parent 49 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
 
 >> /Type /Page
->>
-endobj
-13 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://bastai.substack.com/p/data-is-a-belonging-of-human-experience)
->> /Border [ 0 0 0 ] /Rect [ 49 714 230.76 726 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://bastai.substack.com/p/field-notes-early-october-2026)
->> /Border [ 0 0 0 ] /Rect [ 49 698.5 188.51 710.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/field-notes-mid-december-2026)
+>> /Border [ 0 0 0 ] /Rect [ 49 714 194.05 726 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://bastai.substack.com/p/what-do-people-do-all-day-with-ai)
->> /Border [ 0 0 0 ] /Rect [ 49 683 216.28 695 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/six-predictions-from-a-close-reading)
+>> /Border [ 0 0 0 ] /Rect [ 49 698.5 270.2 710.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 16 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://bastai.substack.com/p/its-time-to-focus-on-the-water)
->> /Border [ 0 0 0 ] /Rect [ 49 667.5 178.75 679.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/the-ontological-rosetta-stone-part)
+>> /Border [ 0 0 0 ] /Rect [ 49 683 271.88 695 ] /Subtype /Link /Type /Annot
 >>
 endobj
 17 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://bastai.substack.com/p/one-man-cannot-hold-the-future)
->> /Border [ 0 0 0 ] /Rect [ 49 652 196.85 664 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/data-is-a-belonging-of-human-experience)
+>> /Border [ 0 0 0 ] /Rect [ 49 667.5 230.76 679.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 18 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://bastai.substack.com/p/ai-will-become-ubiquitous-human-judgment)
->> /Border [ 0 0 0 ] /Rect [ 49 636.5 291.29 648.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/field-notes-early-october-2026)
+>> /Border [ 0 0 0 ] /Rect [ 49 652 188.51 664 ] /Subtype /Link /Type /Annot
 >>
 endobj
 19 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Articles/Columns/Crossing-the-AI-Chasm/Moving-From-Adoption-to-Adaptation-for-Explainable-AI-175395.aspx)
->> /Border [ 0 0 0 ] /Rect [ 49 621 292.45 633 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/what-do-people-do-all-day-with-ai)
+>> /Border [ 0 0 0 ] /Rect [ 49 636.5 216.28 648.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Articles/Columns/Crossing-the-AI-Chasm/Why-Data-Products-Break-the-Binary-173978.aspx)
->> /Border [ 0 0 0 ] /Rect [ 49 593 211.84 605 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/its-time-to-focus-on-the-water)
+>> /Border [ 0 0 0 ] /Rect [ 49 621 178.75 633 ] /Subtype /Link /Type /Annot
 >>
 endobj
 21 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Articles/Columns/Crossing-the-AI-Chasm/The-Users-We-Didnt-Plan-For-173023.aspx)
->> /Border [ 0 0 0 ] /Rect [ 49 577.5 181.5 589.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/one-man-cannot-hold-the-future)
+>> /Border [ 0 0 0 ] /Rect [ 49 605.5 196.85 617.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://bastai.substack.com/p/hey-boss-7-dead-giveaways-youre-treating)
->> /Border [ 0 0 0 ] /Rect [ 49 562 341.3467 574 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/ai-will-become-ubiquitous-human-judgment)
+>> /Border [ 0 0 0 ] /Rect [ 49 590 291.29 602 ] /Subtype /Link /Type /Annot
 >>
 endobj
 23 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://open.substack.com/pub/bastai)
->> /Border [ 0 0 0 ] /Rect [ 49 488.25 90.13 500.75 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Articles/Columns/Crossing-the-AI-Chasm/Moving-From-Adoption-to-Adaptation-for-Explainable-AI-175395.aspx)
+>> /Border [ 0 0 0 ] /Rect [ 49 574.5 292.45 586.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 24 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://medium.com/@ibethrudden)
->> /Border [ 0 0 0 ] /Rect [ 49 472.75 84.56 485.25 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Articles/Columns/Crossing-the-AI-Chasm/Why-Data-Products-Break-the-Binary-173978.aspx)
+>> /Border [ 0 0 0 ] /Rect [ 49 546.5 211.84 558.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 25 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=Beth+Rudden&hl=en&as_sdt=0,6)
->> /Border [ 0 0 0 ] /Rect [ 49 457.25 180.72 469.75 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Articles/Columns/Crossing-the-AI-Chasm/The-Users-We-Didnt-Plan-For-173023.aspx)
+>> /Border [ 0 0 0 ] /Rect [ 49 531 181.5 543 ] /Subtype /Link /Type /Annot
 >>
 endobj
 26 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://podcasts.apple.com/us/podcast/how-caregiving-shaped-bast-ai-beth-rudden-on-finding/id1576963741?i=1000805064065)
->> /Border [ 0 0 0 ] /Rect [ 49 418 440.86 430 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://bastai.substack.com/p/hey-boss-7-dead-giveaways-youre-treating)
+>> /Border [ 0 0 0 ] /Rect [ 49 515.5 341.3467 527.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 27 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.youtube.com/watch?v=UCfUNsOHvfI)
->> /Border [ 0 0 0 ] /Rect [ 49 390 249.63 402 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://open.substack.com/pub/bastai)
+>> /Border [ 0 0 0 ] /Rect [ 49 441.75 90.13 454.25 ] /Subtype /Link /Type /Annot
 >>
 endobj
 28 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://trendingineducation.com/2026/06/explainable-ai/)
->> /Border [ 0 0 0 ] /Rect [ 49 362 265.22 374 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://medium.com/@ibethrudden)
+>> /Border [ 0 0 0 ] /Rect [ 49 426.25 84.56 438.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 29 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://shows.acast.com/authentic-ewe-podcast/episodes/human-wisdom-and-better-leadership-with-beth-rudden)
->> /Border [ 0 0 0 ] /Rect [ 49 346.5 303 358.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://scholar.google.com/scholar?q=Beth+Rudden&hl=en&as_sdt=0,6)
+>> /Border [ 0 0 0 ] /Rect [ 49 410.75 180.72 423.25 ] /Subtype /Link /Type /Annot
 >>
 endobj
 30 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://podcasts.apple.com/us/podcast/your-data-isnt-exhaust-its-a-belonging/id1596588580?i=1000757943792)
->> /Border [ 0 0 0 ] /Rect [ 49 331 225.7 343 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://podcasts.apple.com/us/podcast/how-caregiving-shaped-bast-ai-beth-rudden-on-finding/id1576963741?i=1000805064065)
+>> /Border [ 0 0 0 ] /Rect [ 49 371.5 440.86 383.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 31 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.alistairlanger.com/podcast/72-your-ai-is-your-mirror-not-your-oracle-how-heuristics-hijack-your-thinking-with-beth-rudden)
->> /Border [ 0 0 0 ] /Rect [ 49 315.5 388.2063 327.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.youtube.com/watch?v=UCfUNsOHvfI)
+>> /Border [ 0 0 0 ] /Rect [ 49 343.5 249.63 355.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 32 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.youtube.com/watch?v=Bd9xqcAqVYU)
->> /Border [ 0 0 0 ] /Rect [ 49 287.5 217.4 299.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://trendingineducation.com/2026/06/explainable-ai/)
+>> /Border [ 0 0 0 ] /Rect [ 49 315.5 265.22 327.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 33 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.datastax.com/resources/podcast/redefining-ai-ethics-explainability)
->> /Border [ 0 0 0 ] /Rect [ 49 272 277.43 284 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://shows.acast.com/authentic-ewe-podcast/episodes/human-wisdom-and-better-leadership-with-beth-rudden)
+>> /Border [ 0 0 0 ] /Rect [ 49 300 303 312 ] /Subtype /Link /Type /Annot
 >>
 endobj
 34 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://open.spotify.com/show/4sRBHMDiGOuIbJ4tJwYjgK)
->> /Border [ 0 0 0 ] /Rect [ 49 256.5 199.6 268.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://podcasts.apple.com/us/podcast/your-data-isnt-exhaust-its-a-belonging/id1596588580?i=1000757943792)
+>> /Border [ 0 0 0 ] /Rect [ 49 284.5 225.7 296.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 35 0 obj
 <<
-/Annots [ 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 
-  23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 
-  33 0 R 34 0 R ] /Contents 47 0 R /MediaBox [ 0 0 612 792 ] /Parent 44 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/A <<
+/S /URI /Type /Action /URI (https://www.alistairlanger.com/podcast/72-your-ai-is-your-mirror-not-your-oracle-how-heuristics-hijack-your-thinking-with-beth-rudden)
+>> /Border [ 0 0 0 ] /Rect [ 49 269 388.2063 281 ] /Subtype /Link /Type /Annot
 >>
 endobj
 36 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx)
->> /Border [ 0 0 0 ] /Rect [ 223.35 472.5 542.38 484.5 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.youtube.com/watch?v=Bd9xqcAqVYU)
+>> /Border [ 0 0 0 ] /Rect [ 49 241 217.4 253 ] /Subtype /Link /Type /Annot
 >>
 endobj
 37 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx)
->> /Border [ 0 0 0 ] /Rect [ 187.23 432 384.53 444 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.datastax.com/resources/podcast/redefining-ai-ethics-explainability)
+>> /Border [ 0 0 0 ] /Rect [ 49 225.5 277.43 237.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 38 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.kmworld.com/Conference/2026/Beth-Rudden.aspx)
->> /Border [ 0 0 0 ] /Rect [ 144.98 404 316.16 416 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://open.spotify.com/show/4sRBHMDiGOuIbJ4tJwYjgK)
+>> /Border [ 0 0 0 ] /Rect [ 49 210 199.6 222 ] /Subtype /Link /Type /Annot
 >>
 endobj
 39 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.wearedevelopers.com/videos/100556-who-did-the-work?t=679)
->> /Border [ 0 0 0 ] /Rect [ 147.77 376 234.46 388 ] /Subtype /Link /Type /Annot
->>
-endobj
-40 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.youtube.com/watch?v=hcqpT8yilPg)
->> /Border [ 0 0 0 ] /Rect [ 79.4 273.5 305.85 285.5 ] /Subtype /Link /Type /Annot
->>
-endobj
-41 0 obj
-<<
-/Annots [ 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R ] /Contents 48 0 R /MediaBox [ 0 0 612 792 ] /Parent 44 0 R /Resources <<
+/Annots [ 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 
+  24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 
+  34 0 R 35 0 R 36 0 R 37 0 R 38 0 R ] /Contents 52 0 R /MediaBox [ 0 0 612 792 ] /Parent 49 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -293,52 +276,104 @@ endobj
 >> /Type /Page
 >>
 endobj
+40 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://luma.com/edipixp6)
+>> /Border [ 0 0 0 ] /Rect [ 176.11 472.5 511.2 484.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx)
+>> /Border [ 0 0 0 ] /Rect [ 223.35 432 542.38 444 ] /Subtype /Link /Type /Annot
+>>
+endobj
 42 0 obj
 <<
-/PageMode /UseNone /Pages 44 0 R /Type /Catalog
+/A <<
+/S /URI /Type /Action /URI (https://www.enterpriseaiworld.com/Conference/2026/Beth-Rudden.aspx)
+>> /Border [ 0 0 0 ] /Rect [ 187.23 391.5 384.53 403.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 43 0 obj
 <<
-/Author (Beth Rudden) /CreationDate (D:20261201081812-07'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261201081812-07'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Business leadership, teams, and systems that help people) /Title (Beth Rudden Full CV) /Trapped /False
+/A <<
+/S /URI /Type /Action /URI (https://www.kmworld.com/Conference/2026/Beth-Rudden.aspx)
+>> /Border [ 0 0 0 ] /Rect [ 144.98 363.5 316.16 375.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 44 0 obj
 <<
-/Count 4 /Kids [ 7 0 R 12 0 R 35 0 R 41 0 R ] /Type /Pages
+/A <<
+/S /URI /Type /Action /URI (https://www.wearedevelopers.com/videos/100556-who-did-the-work?t=679)
+>> /Border [ 0 0 0 ] /Rect [ 147.77 335.5 234.46 347.5 ] /Subtype /Link /Type /Annot
 >>
 endobj
 45 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.youtube.com/watch?v=hcqpT8yilPg)
+>> /Border [ 0 0 0 ] /Rect [ 79.4 233 305.85 245 ] /Subtype /Link /Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/Annots [ 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R ] /Contents 53 0 R /MediaBox [ 0 0 612 792 ] /Parent 49 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+47 0 obj
+<<
+/PageMode /UseNone /Pages 49 0 R /Type /Catalog
+>>
+endobj
+48 0 obj
+<<
+/Author (Beth Rudden) /CreationDate (D:20261218195839-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261218195839-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Business leadership, teams, and systems that help people) /Title (Beth Rudden Full CV) /Trapped /False
+>>
+endobj
+49 0 obj
+<<
+/Count 4 /Kids [ 7 0 R 13 0 R 39 0 R 46 0 R ] /Type /Pages
+>>
+endobj
+50 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ] /Length 2506
 >>
 stream
 GauHL9lo@7&\[Y:k_#GQ/d_fu0.Ef$>-1G_h9mWIilbY_^^qIn`5"0Z.&Qq&o=B\Wad!">j=7@A6kL9[FMI6mr>H!]pdsOj[NW5pUE;ZFPb`E1U1>0:l0]d%hnAp[h>Y\[hmeL)qs.>qrk!b`,l?u+'1unZ\"V3GDV"H`2U?M7^X7hF/EuH7hpL75FS@q:E:hLn5)j0\[!OPg>4kZ.d-lBKMe!<5E@mJlVe=%,iTG^c&9_5SHHsMO>B7%@=*r9>e$/SgQH:<`WtGG$+GqDs]e]Zo[,+d9HW!j=NR$+?/T%a;rM['20b7HJj`<pnp2"<p.b@E2?X;QLku.>3I_5\R2j^0#^%%)]MUqR1cKVniYVfJ]7[I.9D!tQbBKbS#I/]'LJdmJoG]CPP6kfCjjHH-\YH%oq`cMAkSB<E7O@)N2_!)!H8==G]jPJd\nE9&<O/BM?q9<ja-5T&.9qt,ni$=.++]B]*f,`<3g"DW>#P"4Q-UXe*-dd3!7UdAF@_sk?5rZ/e9pnZD9!().C?)9rX+m(o<Ku02?0Xq[SR%O"[nP=SniHs`?YXFtQSMR',_9m<d5V8O/=X(S8+^NIfmac-8XdNH/\kB>IGm/4YUL>4%(6Y6`_YlJWZZT.Y>q\fXmMEl`6Q+<SHiqQB1_i?A%Xb/)Uh13CVJ47&G+;R,$nM*ijm^HGE"@om"3ag']-pB6<3/tWkiTBZW:1#G"(8R%r@YJ,++VJWmY#`MT',+Ug2NMd]L?hAQMXA[!Aq('pdMdF%0qNf"_9>d^4C`-a2>nmhE(3d4Q?]J]S<4*MS]VR_4jg$qHK+B4B'5MIq),2*E!1kq=8]f,"15MeS^*^O3Kqo=3.-)/*gA4Y8\"r^g@lal<4b/88pOo#&He#H(R9)M9;c26O&2#%&CTm/hdCNq6hC+ih#aLKnJHZbm%F1?C?pX<Ur?VTDA/Q44[#?;Q#JQ/BDaJHG)NiaTB6K6l!qke-0!ZYXk+>rb6=n\FBrP/Tbr4`+2$[XYYWL>rCs4T5pI7HajHrAAtI0cn,AW%b,!O$>R$-t@"-IrEJ-Jcpn#m_>W_E?*#)=Pu2Ci5VMdr?0>5q;f)(2F$?4fDL(M5$3<Ga]AUjKnSH=k1n*ZUX"7!F9R`A)CmBb6VLa%JSJP]C^k"s1CbffM8`JDN9%5JK``)h%p[T1&Xdg%=W*cSSr\cW/lc'BL9[->.JK_e_<n\ZTiDe%DlMDnqA`Dl0Dh@)Bt:"o[S2jp.85@,@rgVFCQS4p"D8"+_D-UA\b%!\cuG.U_iCYD5O.qM3A>`H*=jT<:dVlsJUs]'cj*+A`gVe`2-!\c3T$'i(?XE0*-Ns+rpcr$_7`M6\gEeYTo_5hNcq'gpu3GaU]Gt/7'fZoX\M+EWXXs]S&HrX#@B<L<kdPD2X',\4FJ_[IdX6G^%M6,L+M74*'A(%JEA$&dq9;A5h4#6a#K+C90-G,D:[>ceu*MVT%2a\J2(_CEq/jXI5!>cG!V8paeBmC;OL-V$>PGkCQ4A,XJO%D1XaY^`hG%2X,gg^6m#P6G03IhC/7R7h-akZ!N_"1.#\ESXg1dNWbp><R:aLj5[WQ?ESrjE-V]U3pJ<XC&?co;#%b#?S%XJYlV0d?Rf;6HAErNN,H[KlJ5:#&Fpd"43mQK=]bjGZF>82"kWeAX?$K`0D5m+.b!PIqW+8O)U0*=InrPq9'5H\539/u."W2^3!4-]P9)Hi"@4^XJP94H2847QRKS&+r&ou@TU0(#f'KV<="6743E5e0Ka&,B[&hWKg'?H#G>GAs8h!=]eQ9KiUjbq8:elT]a,IcW/DH89O[9sNh<lWg-o.%kYdq=HaI0Y4,K<UhPM%Gdj7QLj'<s?(d$so9.?agsZ%DH^=9$#2KEBtIW^.0'PF9+sZfnWSIT/$,p2&.6:RlZAD*Z+dJau8mo)F;8<a@I"<*l>BNQ9j-DDD&hE<g*B9#3K1KUH7X#N)pW&jm/R]&S=il>8qZ:jJ$<':+s&0fcaH5aq&Q^VaYuV55UXHHHW>ChWp%t`:;'L`E@Epn)-WA]fe&E2rJ5>F/E-/EW?ASJ`g>kb2a`al?pKSblc)YaU8KE_0Acb6%"Ns0o8N#)mjMZXPf,rU6lMc.qi4cZQ"9W&JlW<Gt!f[s+]KfgsF,+<2/,%O+7=IOL//ZP$+*]4`Ka$&U'\K%"]%%)!hb^g4P-.;8XOVlV=/@p$Ni]Cg`05]jpB232hk<kP?ocmChUVB<F,?9H&D$E'Sn4pi64Zn:)7i5C0nE)ni!?/@'2^O$pjpB;QE8WMNj@FKY+V!*&[O&C\+S(MB/mYL.jt*jX@:5^,OLN)o>5n,pujpbM+&=a'tY'jde;aGkOFjYF3K4^g%h%?P.'98.4;H)SW=TFpBVL2GSLdCE+;!TprQW!;M;KQek#\Y/ee#^Doh^UAk=I#Y>mkJJe2GKimVo>;RGbqnf?\<24A\2AIH>W'c7&f;Im`hEG+!eS=/RdB^P9KWT>Vu.Nl/PK@o^jZ^p^&(#Q@W$,~>endstream
 endobj
-46 0 obj
+51 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2269
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2314
 >>
 stream
-Gat=,>uTcQ(4Df^EN?Mt`GF4f-%Bj)Y^mZ)4<`@@IGq#bg3*_3>A6ZZVtS1"\_XP#fTq@%$4N*oSpTnW\I,9lYJC*qQ:/V>rHo>V&CPYi6+bOAkm^on5Q1P[][GsNK1<?J5AouJG0Y:7j`0Z'KcQU7l"hd>"l0o5/2dBeY)4Kud@[%FqA2m+bm1n-W7,TB3h:6gAGGjNB=uW3\=/D][/\]hYM7lCFBE'Gb:Fm3A'/AicmCL='dZbrdUilP^9[A9>hto0TO*P%na6W$Y/3Yhm0&H?T<CQgJjtZ\2;OUi"+h+CVP!'7ISuT=X#DB^)[T\eCnDTc7,WOOpqS`\R5$Ldg*4_:b\D5Coola>/i$Q\q9h3a(KLU\,Z7N1Z3j3Jd.]fV-MAY;,$AF1#@oCPl:E:YV!hIf;Ps"W)S5n:<#X==PCl^WB;Q9JH=<^=NE3C7mt]!4efYC4mX^MM3CoSVb7P@J;L2(O0pDEjSJ[8uJXiELgm'."cEu!tg$!f=^:sX6:>Ztnd5PS,`Nt6T<e&WP:4'1N_,4QX-%Omp-RGD:mS4R]ISZ*m?`Y\S\e)FA_9Q&Hdn&1tbu>s/AMh%*Rpi@h>++>qkmX=L/+8Z>`I'qZ4og;#PCu_:1/B[!HiZ%p"^Sj<d^k[;>AIgXOgYad0=;%O&rMNhs/`#k2=P,r%baE/nP7Af"MQ(QkLW]-..^'kiMQVRC"eWl>cShFVuI[)`/')pO#.UH0p]ufBe/R/:Frr:d5,JWnKUsS/VLDe\n%O6X"qeGHT2;dDe&gp`P#KqqZ*;7+?Z3N%A^0Sb<H3/>pK:6*!+T**bYpOS+*Q$Ohtd#\&C^4(-mUDk\=\OP5tVVkWI%!?C@CUE)9,!miX9#bR\-mACECQV5'iB3Bq/H3(&68h-A0%Tf$2(2YI`lK"N"9mbe)6#X'iZ>h8+9S**2ZF%P$lD.e\Q\`C8>f7'6demR4:cOKG=TKFH/A!AA'6"H9SUQZFO`:?@:<8b6.?(3GcjnNZ=6mam(%FA649OGN-:V<Cilrgp;F`,_sOlP6P\0pR0.4imL&2oob<9._$2bFl>FCbHjKrRufP2PDqrQ!l8pKIG,Y]jb7<DB(NiV6E*"s7t+@WJ,o$H+EWft6M>T/YgSVK(R(>.9SH?Iu!0=?RMmkf2:Nmmb+42k0#%4i]pW:Gp&r4e9--j2u>l+of?6GYe^d=,i:`.Q>pa=?l$KaFVulpq%)b.kRU=+>T7eb)aM(-*0r2b`2!lVMSIOHUO!cV2I*FWZUX_L765_YW/mCp?bWDeC_BJ427p\]cE\fp=9%\hGVS^NRF#D](#"6oBCXg08Q:LiZW<T;HS_cY$;NA9gdPrPm1UG-r-RJrR-S/5u^oO&=cj@V9eheJg!iidOWbhD+\fGS)f0"f%&i`Q*G@T?4!Sgka]f2f+hfsGh4L;Ej\k2]KQCYY6s:O66T4:/:_@"5UDYDo/%RsUm>%@%<3VHFj2#U=Cba/U/&'uRNeNqC%_fmNU)ih]'WEF\W`j>oLqLT?Q^DmNI)]nTICIXSh=>i.F;TLW(rI-WoMU3St?62rM`KMd;Yda^-j`!J).%@[*L3g`JfMj8E?p?:J/tf1!sJ68Ydj;[8*;7@k<td9ss;SS*XtQYT[MK(rIqG>XU*r+O?E*aJ5h=@_?#4+Kq:4+`%]F-OQG<$jTS[:GbBE0g:_!=pkQWg:>(k4_/s.NnlI47d$4AK@DiiqQ!?3jc\Lon'?U%TO0;H_VX3\S)>p!i@_--!eoV]4Z]X**o?kK(W`mP(V:Vm([aKinl:9](CSiQ?LP!;p(@*?*Zn$<T2aRtq.MfhE1Wp2gX>Xp*tI&AC#!YbUO*\)>G1Sk]C-5:FWLm/=Els<2/EK;>Rroo7Vj9V6DN<#0lT@HQ0T)k9W""nC&BC%n-I0Es4a'=(tmD@n:"0bR`jLQd`*5#0W50eoT*g9L[p)lCIgVGL>OQSQ)PD']DKKd:q@^jQ?Vd3l?!ljcMIm^lb.btE/,_>Mt7J9%a(+EXH6Prf!A6jV],a!hWI<=]H$'n9'";q`'U.;=?J7ga/pM$`2ABB<fAI".lhC9.!'8;YQYulH'%VM[=4nAT"_lH"oVf4T5",f;E5/VUT]J8"LiYeZlVi=+Z>(tjOq6UW%OFfmd%CK1)?&@Gdg!5s.8U,R)md^#:tgV^%\"!63M@crtUXMB/!h@bOJF;g[q^jK9Y98q2"'Qa`=r_m:u)H-[mW[-!6GTB7>p'?67"X0:[cunk4OR^`tN!@pYdNi^]X?&$VEl^]~>endstream
+GatU4?$##H'n)]]EN<!F@8amEi]DE@fUhWQbW:L3]_J<T2:/Vlf!ZjY9]a=Xghm/$!T>2U$S[b?SpTnWkmlncYJ@hA9;:C0I_?(:#\c>pT\XG5oS+urTDnaf?Kq'86*jepNZ7ngSb!jf\Qla8@>C^QWXWORTXuD.V5F:@<KSO`qVsA+s$P8MnH,m8l?(e*:+':2)8<f-)/j[<Y-V_Bg4*nEfBqu\3\3%_AX8J*1$(/oBTnhZM@q@IBsWLc?Wm4A>huJ@TO*P%na6W$Y/4e3m0&H??`ud'JnBq'S[k)X"+h+CVI/OLISuT=X#DB^)[T\eCnDTc7,U7IHsk7nR5$Ldg*4_:bj'9noola>/i$Q\q9h3a(KLU\,Z7N1Z3j3Jd.]fV-MAY;,$AF1#@oCPl:E:YV!hIf;Ps"W)S5n:<#X==PCl^[B;QQRH=<^=c.6$qh[bjGX[*eGh#en$F-&47Q6RYsV"C0(@OC[]4#%Mu!]`X"\1:/#S8"bqg?<o>^:sX6<o4h!dl1e.`Nt6T<e&WP:4'1N_,4QX-%Omp-RGD:mS4R]ISZ*m?`Y\S\e)FA_9Q&Hdn&1tbu>s/AMh%*cb`^-[5,YmdMYMW/+8Z>`OnIE?3#\CPCu_:1/B[!HiZ%p"^Sj<d^k[;>AIgXOgYad0=;%O&rMNh5??4[)L+"I#OS:SGUMZC!acPdo4r)cP^0+qn0dP*.^LH03AH3k-a*qsUBa'a2G:%*caCOaO,V(6<eAJqF<Tq8TfIf%m)242RCQ?Y;A;*,&gMUbI\`sYgK6'MUogrV)/Mq;kO%Q&Zn>KNVD26[Aa=H[rh`_-P%3SS+kciTp0U$N7&SZ6^B&a?=oL-0m5j4>Es,BRIl8;f)Rgn\#,$+q((Wu>YSe@gX6h?30)V*`H'ZRbZCEu1M/n-4hEbK%R!?JgP=aAFP`CnNk),UIiX?"%b3!0!$Ea-XZa#S$($*n:o?76b7-Jn>k-@aCg,p`<SkI4,BTu.Pa\@@kc.\@bC(9;]Hefsn"WC!DClF+##o8rjdcb3F,I)WY0bsJjDU-U?ZQ/a7R`GViX8t@4L'c'_"H#,@et/^B>j#-N'KOahNI.C^q*G:=%H]5W3L]Aqd_uT")$"ZmC/tM7IHkYIl0u/D^&8DBG=kB;*faTe'_'MC+_Da@^-JbDRD!BUIt'g,@N$%8V@<pLjcrr:Lt.,4O)=sd9H++NI'\Zie8ma*M-<E.0SPm@2dd)-*V'`2L^02Qi7851TlOZ!L%U)dT,`[CQTkko\'e03%'g/@39S=kSnh@T\)t\R/CVP=r&pdqc-f#u2Ur>I(dlPY<*65(*W(#)U9<KZ427q'47&QmPcrr1o9Ni\Dj6h=e:lMtSknOUHpIn#((Z8fQ,5j?ETMf!C)V]^1n_R[;4:%q`haD]H`4#tet@(60>Ei;2e!/L1gN\VTeEl(`LUn0$Vji+Q+%MRguWf=W;bIaOM7lj-G[3)WL'Z^qVh)e@!krc@i#Jdb!c=^C\X/[]'WGLq'*5R_J+fF.BI=aLrU_2H5^q#c-d:DI8@1>C]JFf&kRFh)NHm^W`[RMFSc69iL7:>@02l1_8YZ5-'nZb-A"i*l(U42X^gto+K.Mh8N\%HPfoCaVXD2<21tI&7AuTYckqVp<TjahDjZpU0nLOrQ&pS2VoKXD@H1tRFj)F\[W9HNY>:,8()\a!'l@o&bSA&n<\,t10-KK1/cGaUE6paBmTa3TGcH4d&^#mVM58j+Dt#K\*q&Ba`oh6u/OMBVf=[A?I=#bBg:=b!o)%YJ=tgfcWs)k_D4cPs\;P'c5b7[1O00t.#BsPP!_N+L,'UqoS,:M3I$J*h`PV;Af=Pi0qM9)#O,]s,:T/-kHn:g03)<J*S_`j=%h?M&WU\tO7cu1![Qr_WGMX@S)E\YjYjdHfCNpU7F$80*WcJm'6u%Dk\(+qqIPr]8:&m#::<'-pUDUm`N58p%!Po";ZE^[mdg3P9>i]L`2Vu[]K-LqR7sB<8EeMa@+S:%#IWGKdR4^cUpaOmB-sPQ!J2HIDSt4=D^X%7T0QMpX!&i(dG\9hoIBYbAh:fqB9q6)0O?7lL+Efcl)hlAjUPM?*3NdU-Y*W?[fEb7`"cX?rl;o_VS1J\u&?l>-cZtK@:251YoU`k3*!Q:j@!AL0ZV0I8FKW?PmJu1]dE-\_VhWhX<+aJQ,bV_T>.^\ff4?W]h=8Jhc2W.!Vd^k!^a<GtXD>Q-bRt8MA,M[Dgh$a8QFAh;CgieS<c3rg&Y]dr<gTnQ.h?fTO-T[H)o!,E&hHZ:1EX9?dr)\fKeni[I]4t1puHRGbe'dD!7IeF!H?h7li~>endstream
 endobj
-47 0 obj
+52 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1914
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2046
 >>
 stream
-Gau0DgN)"=&:Ml+FQFZ=;DpfRf=Yo#L=f)1Ado6X<I#IX##,XbA7fA-Wr;_[)$)WbG%AH.gKZ#RICdap4sLRfo^LZ9Dun<'_>CqOSe%SFGh$gL7UMfIHM-=KqFK'VBU.oLcfp,L=3^(LhYM9C!;mao(/X:hM;^LT+r'N"o[>(:manp%q@99Ep&Yc=<3'*D[@4l+B!?WJ$XU!H]IIKB*Ig"[UL)7Qg.=.<W&67@J\a#U16JmX,fh0/3p+TjOo?]+gFK_*&_O[*n@`\@r,T]pnQ^4npO2PDEaU](\;-M=Brni'@KpbDpN)265Z\;fp`q_%$G@,BEC_`*R!Cu'>s.lZ-#6Gu"tb0f_lqU`*)p[tVGH"R>/"'^Bq-oqJ.m$l?m<S6VBi&NV[FgOD.XbVLb>=sjP^e:.[a2F7Ok64]#,#U$X!7+\dFFeTRuG8p_CRCmHntNlE03RnFS^f&I<)IT)^X3XC.6Lc/W1O5p74Bs*1(Pa3;>eKE95,K(`36f#AS3;:9ZYP&4S(Gq^5Q&=e(,=C<b?$WQsIHdZ<s!l7EpatV?g"dg.cNYteL`\bW1_1b6V$s(V7?C.et_Bge!/e^W631%QI$`0Ja<5!\4ggfl3@0u5>6INSu0dh]u0U1(VRgK+WE[+LgL3'6sT@.D]5[gtIrfX/V@X+MC>*"-;[8b8s"Rc=uQh&_->$oATZm3,g!c+deNnDc6pMMIGQ/RC9_'ZPAg)'Y5H@j5K<*\1q0U@SWrQV5ddT'1\)o;6=%Wu9Y(V/I\.g1<R](G;4e65?WPSH0g+"/#'U!_4aaQ>,B%KTY3rrMa<;dg)@X%:ELNMGa_LpFV>1q[6jd`E`=,<lA:#naa%F2[58gWW&X[=i"Nl0g'eT2s+"C-Y!;\pGUuf,;j<N7gg-Xq-jE:.&4:OuPF]-&c:ck'D[A7TcEqaT#p7JrB!]YP5*(OP63;CEan97&,RhNqH;2`-n"Jk[NNKK_4LbgiC'^)OcNeZW"%/71-JXB9Q"A7IFrtWE,uKB7bN^/Zq0\$J'E`]NVB1fQaO_n5L00o<94KP%N,nkTJ.Ahhb]cTbcEB/s"JZYU2poYL`o-.4%^!7hEfg?&7\7X#AS1pM"(PXk8@mc\?4OVtf]c]YoW(MeBrXlGj8*;9Bd$QsgiTKILZS+Isc?AA9u#eY%6@?=SctL5*9!OAX(U.K:?sYaj?KR^jRlH'CC$$D5L'1._gcgeHg;ba+JiLU&)OI=R)71(oj9(QgjtOK,-&g:Egmnai3q@RGlCc-bmYduYkH!lgD6S*8\bQ$1lpS[`O:1Vu.mlY#pfq[CBMq'r,p6126DUc-N`?Ppq5N_Z`=.AnIaMt(';,r[C&emMZcV/p&=';jfmXeZn8f/QD:AiH&u!Va]KHA?\@5fL-r*&@&T`1)Y-TA(Tt?=Hodq@R$+Xr#9i3tE2qSHULrRQ^N_)(Ef)_Zf\RlXVWoe`)b<&I'dh&Ak>.>*8M[O(Q']Im)pT,)^1T6s/i<pp.R6YucO*b\aZ@1hh1?]fXHB%T(NLIRuCBd!::_dniS+0FHbJ.`Z>o5;H4MAbR5eHSbR;1ZEZtp,7m@DGoQ^4`1B?(fJqE?]/XmO"9uNA"dHTqTPH*bsLWdR(ce*k'=(DU\]#3jsiY:^X1nF??2m<3jJR_m"6h-_?<)R(!q#t-*+#c)UA/&RZQ2OcHK-_E_)>>l&6:@W&2F@=..p.CDe9Pr28rJNaF:O.ZrU>ADd>0>;f[;f"B0TNCd`;V,>IpC^!2sS_H/mkB/\,8$7tE<3ti=/hO]4Y*i[J$&N*-ANEsW$`.i20tYF2Vd*=aU-A<F9^V^bD)QbgH<s6r7l[u@`tN?2G%,XX2Djd`AqiO>IdMB("dItE*cbl!,1Ag<1T<Z4LhuB/ouK_jj)k$07J*SHd0F"V#JWHt(B~>endstream
+Gau0DgN)"=&:Ml+FQFZ=;MH<NC\D0E0Ebj3blSB_<I#IX!DP+WaNV^`<Vu=@1BMBO9SB1Z.::GuqfJIu5!9C?n]S2pr?X^U!Zub!3%dnei)E;`Qs;t%o&du^c'=$ocn*^*TApC&J%77W31JN"4E.>T=[JfVFU4a%#UkK.TGL*1FM>JEa`j,"0J@\A:pj=Q<NGQ]8T4V]CV3WSI[*Ro`r<]sHEEKBZlL[:WDZ!+!1Na-(Qhh$+eg6T;MAr[`6pjUFn`m&e3+J3"MV4#Q!:7-4-#<Ga.<[!;t>l[Ac!bi:makP).10@kWZ)HeBee49/_\c'3soBHu@C&&8%A.)]-Qo]M-aQ2F^?"=*L]F.!aohUZ#Z?]Vb#EX;a;lUB%gN<1Ujg"iYQJe)cN\E6E.D](+u?']HA40h,k$@uR(oCuJMYKl;\$dn\rI^>[iD@o-pb7UA@"liC.M#0aOWKXhdi+Q,aV;37/:'5TCY$c7e7(bR99"`S?+E"+b@4AA-Lf3B8(17prg6<ID)(i-tP)%6g,BJ;[[)K2-Nrcp\R4hOrFFL?F$fZjd)@9@t4UQOJm9r>dP8N9OF*K5%=oR'sA=r9Ae9R*S_DlP9ZA@.)n1Tr:/mDE6W,[N&U*7L!_3#=9E@MMc3>7:?"3E`-#pC(>E%K:Z2Qu#4PQLdbm5[.0@5E[)q1g<l)!p7@\'aS]XkFQ?::I[4=/%oYefmo?/K6>Ef>[aUR#Y3$'?Qf(OOC#"uH$\.+,0AF!Wf:V>.;B<"b)g+Ml3kh\c&DUWR23%W6/VBg06+3u;Qc5<rYE(e1;GOtet\_6QE%@bY2Hqog6K0(SZQN/;_&D01T(ZW=ohc?@fMl)C#hNI(ah*j\CTRL>aHZu=->"R)5]`0[_KB*NB:#dALs5(j/#LAe1qb&ncdujE>LB`TornY=bCSd6RdW>f*^4kSStXZD1jLm^B*m?Oa[R21K2H0*'9/ugG]I.,YYIkZ@MC$+:Z3o.GYXdmH3$L9R)NDKP[=)kuoClH*LU(=$6BcPPZ!qn2<R9LFH@V_tNU->LXL*)g)N^6NNC4nQWCiF2O!ueu6M%?D5R'n[F;D=UM!`7b7YjG8s.U4\!sdC[gA/L+i.:cYt@?^`B3E4)%tY@.kf<o.X/_)pu!7-'][8OkIaSck-YGHN0"C10FaTs09P3Q/hZAYbAs-51Fd.ku9=M@c,+\d&&eQJ&R'*8_r;ZD/#Lm_M086]\]G+k3+RH*e5o<Gfc"m=4u-mbJ_UCYq:Hc)K^$VGD5oe]KBr1grp;bB-A$MA]B0I+sJ`V_fusUHL]H!e8*Q@k`J*cHcIt;^;`hV7Gni5rVmlH$nq=31Y$0HOkVGTMgL[]OtN,malAJad%rYsK@Kc$:X99MZ1JmBlf0[b/$i")Eron:Lb1rQdS&FpIFt75,bir089AY1HDc+lC^8kBh%n#!6D$$.CQ>Nd=ZX(e_Us0/FKFgNB_;7hg8<\d)3u`fARDANdj.g\C`7l$;LnKcU;DqIV&`Y_\qhS?%Qj.`p6,m^MjdWI_eW^A-N#s6E""B][P'I5OY!)fgCW7DABEj&PTcDs^jp:SEu9spU^;MfLG!>57-iMs>d7LjbBpTaHnR"X%-_u*3K!;oBht-(bS^a7#go)<EOe.B3s`\Hl5#7qS2\ZImQF:k%OoF%It^`ffP-RgiGaUWBk0QcW8r[,?P,p:P#I2"$B76&"Bf&_KB;XFECJ"[El1bm@!CG,[ZJRdY2P9E\IrW/'929h3]D+Y-h'm43DQnYYFI5rC`JPq!sSDM.jh*SB4f=Z5.HosO6@rFmB]Tn>SZC&6(`SG)4B8hjW'"#Kb+jQ:)MCb"+tEqETsWn&cm]tqm(n2;f%/(!NKZEnSXZ3%1Co]GVR698^,!"P%_F/_\ffEDH<V`T'\P[Lp@#U2P6JU1)2YjS,ePQ'h1m8Zh70LDJk_&U&gf@DOM1"\Z8(kh^9YUi<%+]&dStEmM[.)Qql>Tbl0NOjC(-fO#gXno5m642J52u`\3Pc83\,1MCtTE]u(iCf)"1\6Xh3iWWrZY2u`s]&4GI~>endstream
 endobj
-48 0 obj
+53 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2222
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2409
 >>
 stream
-Gau0D>u0KQ&q-BZ;:8'\1TMc[[duL4X,m>@!])CLD!hBY*N'SF@X!1R2JcFcj7cO-"Lqt^DU=9g"?EpVe>ZAHVt$^<+4'm--:B5&qXr&Wc_pT-]Pb>So.)kmJ,8o;lC/rH0l$H`laWYdB/b3n=1taUOPcgY6B)YH7s%t:<`7BW3\03W-NF!;o7,0cDu>2'&,#eTG-C'n4kY73QOD[<3F&,`?c@L8F3sCE$$oK[9$8b1Ti[K%0[_:+Rk;TWXJF)bQ+i(H&#?d`j+mm?o2;ISmC;`A"-2D%G()UGan+3e,O;i]]:m7>;:nl<^X0(kbsna=)>u&/*s6chP1peqZ/N7>X0O^Uf:bs'e07%AisS]8U9>c'.l(:k=YlHRPCSFVb]BU>PXgmK3N)pA=rU+93uUY(]Rq1tQ^%s.\81j[^OQ!g%Xrma4:_;KgEN<Z3m16dMIe>is4V!D?0Eh><\SA7Y#7MG$b6[N*IigMG6$gQ5F1H2b*]t2AJ+-sMHnLZ<)Vnh%b*GgXAOZammPl7X]=TS2e`cI^ST$0gmTGC&%m5hG^jZPlk9DE?q[^H!W:^:oO:Rn_T(=GFKgla&ZNnRRVBI#3G2k>WmLQ]:j_'r3"Feq"\t@/C\1X/2_+eiX"ZZ4emO?(6tqc.S\KEV2!1BM6P`"##r=nODJ<Q&.iHC1#lHk8C`(\H&,O>/lub@cCeq-iA&ZYlD,p8YBca6-gJ;I$J53k#XCNtZY3?ktQPTPlJAQomI1X'=!=55'^sf@Y,'cZIKW/sfehU<`Ui@5#q&n)(&0i^18ITJVJtur#Fe8%+EugG#0K<qkhj@N">Kl,s@YrtR3AcH8`DXZ)Y7K=PmKr+u,_$:)@g52n9*nHgVs4RDZsmT#N`j-h>Hq)"&sh(:,V%+dVDa2%M;N1GSR-C3J4%uaC\a)iN+Pe;]k;29d!:aEqijJn[0CElWEt7'D/R1oI:R&1KU+?R4qSaIajfTEEoV5PM%mt<<#N%jEghPki1r0s7LR#%,njbLVSG%k#1c4L=LYZW(U]pLr=*bV,dUI-q\%8pm"T-,,W1u>OsWmLqSUa(Oi\eU#[`8fo1M+(6eS8*"]Ku?ZJfAa#Yi&O8RDK_F!]#PqfYC6;9qR1.tH^NrSJV*J("?%76ctjF8uJNb,pCFZ=j,Cm5I7ZN8<=%FU!UkcW>a:?\20oeDuJALCp#o?lKlW6M%%LU[83e^Xo6(d-2!p50ROko"DbabG@+XZ!:^/bp$TdC_PN9,)]BZTpAm'$^6R*]\5(:DL9%kDH;E6Wo`5&A#%VX8se-;A)ij/I4q0Z=-_ATH'9!F7-RFk]6lYbOi`$>$)QDcV*Yds?<PWsW=h7Q_1QUQXf5-9cl!`bC=3MVXh`f/(t)$GVF,nD!c?bl0S7;ZCZCD7C4bWk%!Rt^Imm-4PK![9\"&q0Ob*P?`K%2la;raJDT5AC1[,hA%J)esGt61"[OZGF1@Dob['%mle!`ZkJ_WDlX<T>7Gon<7^E`.h?]3d-kPa;6F-_FoDP3X=/`sAHpTX:c9,Ha<f_[3Tl!#>!31EE=b#W$[]=T$FRoLoZZ.=L\YJiu!g_=Y\nh/X2\V<88R!(&erI$3j*Q(pTH-)E1q\+?GL8J_IFos/&s8-#<(346Q'Q,*Q.6FVoWMdiHrE7D`$PC8m+fd]\fgit7+?S#]h6J6JTkF?_.X7tO=2obJa"'%\H@tb0gt$Mr*?;[e.tV(CL3q1tE]Kk6`!48W+7uZtf]?B.nmYXcGq'jhnLu]nfZUg"Z(NgY_MMC;>1A-'+j;o>jO*FH=RF_o=C2"0%/"l=)BBa.6=s<aJI+?']$8>a2)d;"65CHp2/n^mhgI-'MY9?pit<"L677:d!Mb>^n;D_.&$%oWi/YIB5](YtSO%0J*7=\(LV'i/'<!F72e"QG=/\$)1b$a!))m"%l[IdH3&Zh6+1JBlVGcW`n<,D`?"2d:_T8+Skq7sZV8tF%Y9!Q^(VP.S>-1g[lQs`DeObi%C4LImkQe#a\PS@[/&rauGM`X<JNK%.U\e]=cPCU`r=1#$&,9sdiE4M]liUKC""\a#m,522p8u<i4jG]]YhrsE><C0V:!D0Q0m_#Crr5$(hqR>@hN_7EUjpr"j,lci%rONJ>s);+LhfrSGTRb75rD&C,6%&:5cRb:'?[26QjI72He>BF^[2L-*srM$[hLP*:kEPjq_Q#:C2=M"D_sVU]ka-/)_:jk$@Vam0c\.<~>endstream
+Gau0D?$##H'n)]]EN<!F@8`I]J,mngM@\HMD3#^TKRN>_,9#(:e?-)'4)E0&hfE!g[b$K)-'bdZ\0SKM\`]R]Kh$"XGj]J]'9*h#o=7@tLDCj"HEA5?Y39]lks(f_4%$`%g?P$VnNcV[\,:n\^96(aN_bS#)Io1hFI02_;U]hNc_H:Cs8#EIJ(*Cqr.5`?r-kj2qjm]-hWq)0nWrW_[9K3MrbJ!UIfFrGELnX3e!,Ml;^R,nS&fDi'M5Qq2@W[W_U:[-CA#SF)K_C6_L8WIWm_lj*RD"^o6H*RYLR2pD>.PLe/1=T]2%T<\s%]uC6^6C?^^_b+g2::%[h?RGjb1'#Yt9)WO"RhE)4ho#3ntIX,,l+N0\!49]jdAi*e7E9^+-?Tqlr<.Y*R<`mRjU""B4ROFuf1EeYM,ND@+7^].OD^OJ:,%fGm0fqiUJbtO:V<@!.qg8#V2FIFU.Qo5PA0#4$S>]j<lItZ:##Nr=4/Bq+Y14cu.6dRn0R@nhuUs<p"W,Jfk+:8;/M6r])W5.A1dK5rr,k0a/RQNS=]_;p*rnocg@f^g^9<]N>r8qfV>L8eBdI%,ufLhTg6tHAC[,/o`4YdFGkj1:-^@s@B]5PId-VKU[H7+7_&c\/_)"t*i=Q1Z.>%DU80-76SH(`BCKofHSN0%(%RMa+<7Ze&[^J>1UKXJn5rSpHBg?h58A#l=p0lpo0PrWuQKdoV(e(K/)c;+7=aj.oXFH-&gMgTh=@);4R#i=f-&DAF\rMpGQGt,$Ye@8BqRAj<:-jZ)cPfR<iOd4QE"uclS;S;$L0<2loLVt9XO/p=1-;qYip%UFPiBLES9Wg1V;N],e:&;O*-G=WF?U2E*!RU%&6IaG_H3+VZ=<!K7eh?ubY>q6KA[TO_ategRNFG'=oM.Ga^KDRr#TJ7F5#R9"XKeu?XK;I`cXU\`:,ET!d,pk`7?H'refD2Z%.11D1?-_0,,;WH>/,#oF@!C06J7YSL%[o(F3k>cFO&QQ!LUQ26EJu)\7WOl-I6_uRau.Q$ed\4&FYBbSk/BJ!1M/NBtfK=PH$`_dSqDT/7%G<b[ZCs<B)Zs'fA1:9mT\S.Ss'Pgh^JoknbT//)[<XA81R='ncSWb]VS?804E'^#AGcq>[V]k;%W!TYO42e'LMZXT,?=_p9EApC;A;_$@QJ$tR!PV-^pY'tKAkbXpqi5sic\%Q_="X_ul8%QbLN];H[Q^[D61Pg3.-7Mlq[\-IDTF),6RjAmF5foGA]@^1LN>]AKS>D)oZ,W+DN`Q;Hcca_=agb;UEBp9mjNX$e2]l,GlUY5V/8e*V_LAm==kXsns#V2Hn7m.U_2Rd@h$%#[N,<"JE`JgC'XcbZD;1+ii2Hm.oD+qpD8t3!B:@'U0E?p-kg,QJ:LGeRP8:3:UAL($O85(53#bOaqHlsc&g,qfENH&AJ$B)5b&CuN+cIg%Q,1445[p-9%OLRLRincd.!p%UqBN1L,?8%:terGt2k7Ep<3[8Rk;F%O6S+0H8S\4IQU%%,^1bMd%(D1mW..0ccJrS&QEY6h^N*:cBNeX3l2FV<+bE:nq.L;1(Fj]F`%VP#&"mJ$*_^[PdO3-()P=T'k.OC.GRH]]"^UJL(eZ4Ne$2'_3V(6.r1Z=*O<s64q]0o.5FnmDe$hhN/9L>F<mt"Qk;Wf-+bFbb\/hl`L[e.<s:Ld,1?qG%j.L7N!7Cc72!M9#=FCq,'I7Q_h]G4qqg*3n%SqJH"e^N//f7bbG=pls:@]N17E]<mbA?aO'K4/b/>.'$+%PKLXBRV_Y$H>.+T3s3,1f\>CX$OV?h[e483O3[_kq4^t:V6j4qb@G,>4rj:$CW,3Q;>(t<(%Q//(uuIdQGdIBtbPKgh"I*6&g$-,>T`[(@@(6X_"Or3,Z;Vl$4-`c8K0j;$EpD[THSFdnR)ZB,pI$@TnF&2',a.<Kk1N@*b\eQV_1DM-.k\bah]$fU8g/NTDc#Ig*o6hPmn@kT=ZbkPAt9@-ef'?)^=@j?i,I3tKTkU4!B:Vs(26.pM5<DKE:J$6PV5&Krn1bR0<BH7`Gs:C!$UL36&#*rnH<\(Uq60Kc2N;h_f!itEgk^mrQ".40/EjYa<q(K4*+ZIXHEh'b$S4Nd+t-;:8_7G&nl)S8>ZR0TE?;:Aeh`@I(JR"R!TgWk+ji``J9&Z[5&RcW,Fhr#Ul@/A:8Bd(u)IFIG&O8^KD/]]$TrV<Yg-(RcFJVnIlIpPAo5:0`^(3#*=\B#-KK?KRE[ha8$G@V"1JU_3e3iR9N:1IVL@\\,el2U3AjUD\qC*.K!bCeoK>YK*I=gONdlrO];X^+e=Sa(Pl(Q!$47ctulD3`#dWPZZbbpBC,#fRiP<rN$Xp&+i`*jU'MIObilk;#NAWP4`[6^1<(<=#Q7C@<*OBd9J3J>#cR"08pj[/~>endstream
 endobj
 xref
-0 49
+0 54
 0000000000 65535 f 
 0000000061 00000 n 
 0000000113 00000 n 
@@ -350,54 +385,59 @@ xref
 0000001053 00000 n 
 0000001229 00000 n 
 0000001402 00000 n 
-0000001591 00000 n 
-0000001707 00000 n 
-0000001934 00000 n 
-0000002138 00000 n 
-0000002337 00000 n 
-0000002535 00000 n 
-0000002734 00000 n 
-0000002929 00000 n 
-0000003138 00000 n 
-0000003411 00000 n 
-0000003665 00000 n 
-0000003915 00000 n 
-0000004122 00000 n 
-0000004298 00000 n 
-0000004469 00000 n 
-0000004675 00000 n 
-0000004929 00000 n 
-0000005107 00000 n 
-0000005297 00000 n 
-0000005539 00000 n 
-0000005778 00000 n 
-0000006052 00000 n 
-0000006233 00000 n 
-0000006446 00000 n 
-0000006636 00000 n 
-0000007004 00000 n 
-0000007213 00000 n 
-0000007418 00000 n 
-0000007613 00000 n 
-0000007820 00000 n 
-0000008004 00000 n 
-0000008247 00000 n 
-0000008317 00000 n 
-0000008643 00000 n 
-0000008724 00000 n 
-0000011322 00000 n 
-0000013683 00000 n 
-0000015689 00000 n 
+0000001595 00000 n 
+0000001785 00000 n 
+0000001901 00000 n 
+0000002135 00000 n 
+0000002329 00000 n 
+0000002533 00000 n 
+0000002732 00000 n 
+0000002940 00000 n 
+0000003135 00000 n 
+0000003337 00000 n 
+0000003532 00000 n 
+0000003731 00000 n 
+0000003936 00000 n 
+0000004213 00000 n 
+0000004471 00000 n 
+0000004717 00000 n 
+0000004928 00000 n 
+0000005104 00000 n 
+0000005275 00000 n 
+0000005481 00000 n 
+0000005739 00000 n 
+0000005921 00000 n 
+0000006115 00000 n 
+0000006353 00000 n 
+0000006596 00000 n 
+0000006866 00000 n 
+0000007043 00000 n 
+0000007260 00000 n 
+0000007446 00000 n 
+0000007835 00000 n 
+0000008002 00000 n 
+0000008207 00000 n 
+0000008416 00000 n 
+0000008615 00000 n 
+0000008826 00000 n 
+0000009006 00000 n 
+0000009256 00000 n 
+0000009326 00000 n 
+0000009652 00000 n 
+0000009733 00000 n 
+0000012331 00000 n 
+0000014737 00000 n 
+0000016875 00000 n 
 trailer
 <<
 /ID 
-[<688cd96d49467bb1e5111ea14fa76239><688cd96d49467bb1e5111ea14fa76239>]
+[<78c622d2570b287ea310b0eebd7417d4><78c622d2570b287ea310b0eebd7417d4>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 43 0 R
-/Root 42 0 R
-/Size 49
+/Info 48 0 R
+/Root 47 0 R
+/Size 54
 >>
 startxref
-18003
+19376
 %%EOF

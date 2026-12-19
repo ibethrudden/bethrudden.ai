@@ -1,6 +1,16 @@
 {
-  "verified": "2026-10-15",
+  "verified": "2026-12-18",
   "items": [
+    {
+      "category": "Appearances",
+      "date": "2026-12-16",
+      "title": "AI Is For All Of Us: From Curiosity to Confidence, From Possibility to Impact",
+      "publisher": "Women Applying AI (WAAI) · Denver Metro Hub Launch · Denver",
+      "url": "https://luma.com/edipixp6",
+      "status": "Panel",
+      "label": "Panel",
+      "focus": "Inaugural panel for the launch of the Women Applying AI Denver Metro Hub, with moderator Carrie Hunter and fellow panelists Bonnie Davis and Crys Black."
+    },
     {
       "category": "Appearances",
       "date": "2026-12-01",
@@ -93,6 +103,33 @@
       "url": "https://www.alistairlanger.com/podcast/72-your-ai-is-your-mirror-not-your-oracle-how-heuristics-hijack-your-thinking-with-beth-rudden",
       "status": "Published podcast",
       "focus": "Judgment, cognitive bias, and the relationship between people and AI."
+    },
+    {
+      "category": "Publications",
+      "date": "2026-12-18",
+      "title": "Field notes, mid-December 2026",
+      "publisher": "Ground Truth",
+      "url": "https://bastai.substack.com/p/field-notes-mid-december-2026",
+      "status": "Published field notes",
+      "focus": "The Women Applying AI panel, why a thumbs down gives data away, and whose voices are in the training data."
+    },
+    {
+      "category": "Publications",
+      "date": "2026-12-12",
+      "title": "Six predictions from a close reading of Kai-Fu Lee",
+      "publisher": "Ground Truth",
+      "url": "https://bastai.substack.com/p/six-predictions-from-a-close-reading",
+      "status": "Published essay",
+      "focus": "Where Beth agrees and disagrees with Kai-Fu Lee, and what she has built to show how she knows what is coming."
+    },
+    {
+      "category": "Publications",
+      "date": "2026-12-06",
+      "title": "The Ontological Rosetta Stone, Part II – the TL;DR",
+      "publisher": "Ground Truth",
+      "url": "https://bastai.substack.com/p/the-ontological-rosetta-stone-part",
+      "status": "Published essay",
+      "focus": "The short version of Part II: data records behavior, never thought, and an ontology with provenance is the explanation."
     },
     {
       "category": "Publications",
